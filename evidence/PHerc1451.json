@@ -1,0 +1,112 @@
+[
+ {
+  "name": "χ",
+  "id": 1876,
+  "no sheet": 0.884,
+  "3D, one written side": 0.884,
+  "ordinary reading": 0.922,
+  "read_sheet.py": 0.921,
+  "vesuvius_3d_ink": 0.88,
+  "argus_on_the_sheet": 0.946
+ },
+ {
+  "name": "ο.",
+  "id": 1880,
+  "no sheet": 0.843,
+  "3D, one written side": 0.843,
+  "ordinary reading": 0.889,
+  "read_sheet.py": 0.882,
+  "vesuvius_3d_ink": 0.83,
+  "argus_on_the_sheet": 0.885
+ },
+ {
+  "name": "ι.",
+  "id": 1883,
+  "no sheet": 0.74,
+  "3D, one written side": 0.74,
+  "ordinary reading": 0.773,
+  "read_sheet.py": 0.783,
+  "vesuvius_3d_ink": 0.712,
+  "argus_on_the_sheet": 0.785
+ },
+ {
+  "name": "θ",
+  "id": 1872,
+  "no sheet": 0.669,
+  "3D, one written side": 0.669,
+  "ordinary reading": 0.618,
+  "read_sheet.py": 0.695,
+  "vesuvius_3d_ink": 0.726,
+  "argus_on_the_sheet": 0.675
+ },
+ {
+  "name": "ρ",
+  "id": 43,
+  "no sheet": 0.575,
+  "3D, one written side": 0.575,
+  "ordinary reading": 0.574,
+  "read_sheet.py": 0.611,
+  "vesuvius_3d_ink": 0.685,
+  "argus_on_the_sheet": 0.622
+ },
+ {
+  "name": "ι",
+  "id": 1874,
+  "no sheet": 0.505,
+  "3D, one written side": 0.505,
+  "ordinary reading": 0.553,
+  "read_sheet.py": 0.539,
+  "vesuvius_3d_ink": 0.562,
+  "argus_on_the_sheet": 0.572
+ },
+ {
+  "name": "?",
+  "id": 1878,
+  "no sheet": 0.726,
+  "3D, one written side": 0.726,
+  "ordinary reading": 0.791,
+  "read_sheet.py": 0.775,
+  "vesuvius_3d_ink": 0.703,
+  "argus_on_the_sheet": 0.787
+ },
+ {
+  "name": "η.",
+  "id": 1892,
+  "no sheet": 0.844,
+  "3D, one written side": 0.844,
+  "ordinary reading": 0.798,
+  "read_sheet.py": 0.829,
+  "vesuvius_3d_ink": 0.853,
+  "argus_on_the_sheet": 0.81
+ },
+ {
+  "name": "ρ.",
+  "id": 1889,
+  "no sheet": 0.763,
+  "3D, one written side": 0.763,
+  "ordinary reading": 0.728,
+  "read_sheet.py": 0.753,
+  "vesuvius_3d_ink": 0.793,
+  "argus_on_the_sheet": 0.732
+ },
+ {
+  "name": "ρ.",
+  "id": 1886,
+  "no sheet": 0.632,
+  "3D, one written side": 0.632,
+  "ordinary reading": 0.748,
+  "read_sheet.py": 0.709,
+  "vesuvius_3d_ink": 0.649,
+  "argus_on_the_sheet": 0.73
+ },
+ {
+  "name": "υ",
+  "id": 62,
+  "no sheet": 0.667,
+  "3D, one written side": 0.667,
+  "ordinary reading": 0.612,
+  "read_sheet.py": 0.659,
+  "vesuvius_3d_ink": 0.682,
+  "argus_on_the_sheet": 0.614
+ }
+]

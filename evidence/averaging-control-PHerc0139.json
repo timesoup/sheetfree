@@ -1,0 +1,32 @@
+{
+ "scroll": "PHerc0139",
+ "letters": 63,
+ "mean": {
+  "saved_ordinary": 0.8549,
+  "saved_3d_one_side": 0.8408,
+  "read_sheet": 0.8569,
+  "ordinary": 0.8549,
+  "ordinary_4pass": 0.8547,
+  "ordinary_5depth": 0.8575,
+  "control": 0.8565,
+  "control_plus_3d": 0.8565
+ },
+ "read_sheet_minus_control": [
+  0.0004131491295993328,
+  -0.00451355023542419,
+  0.005220050469506528,
+  36
+ ],
+ "control_plus_3d_minus_control": [
+  5.4280910262605175e-05,
+  -0.00432342744898051,
+  0.0045506994589231825,
+  27
+ ],
+ "control_minus_ordinary": [
+  0.001593896304257214,
+  -0.002409331448143348,
+  0.005640567035879935,
+  29
+ ]
+}

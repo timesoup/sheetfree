@@ -1,0 +1,962 @@
+[
+ {
+  "name": "η",
+  "id": 933,
+  "no sheet": 0.717,
+  "3D, one written side": 0.717,
+  "ordinary reading": 0.744,
+  "read_sheet.py": 0.746,
+  "vesuvius_3d_ink": 0.758,
+  "argus_on_the_sheet": 0.805
+ },
+ {
+  "name": "None",
+  "id": 535,
+  "no sheet": 0.983,
+  "3D, one written side": 0.983,
+  "ordinary reading": 0.996,
+  "read_sheet.py": 0.994,
+  "vesuvius_3d_ink": 0.989,
+  "argus_on_the_sheet": 0.995
+ },
+ {
+  "name": "None",
+  "id": 170,
+  "no sheet": 0.98,
+  "3D, one written side": 0.98,
+  "ordinary reading": 0.976,
+  "read_sheet.py": 0.983,
+  "vesuvius_3d_ink": 0.977,
+  "argus_on_the_sheet": 0.989
+ },
+ {
+  "name": "ς",
+  "id": 6,
+  "no sheet": 0.888,
+  "3D, one written side": 0.888,
+  "ordinary reading": 0.874,
+  "read_sheet.py": 0.945,
+  "vesuvius_3d_ink": 0.934,
+  "argus_on_the_sheet": 0.887
+ },
+ {
+  "name": "π",
+  "id": 17,
+  "no sheet": 0.843,
+  "3D, one written side": 0.843,
+  "ordinary reading": 0.849,
+  "read_sheet.py": 0.843,
+  "vesuvius_3d_ink": 0.809,
+  "argus_on_the_sheet": 0.885
+ },
+ {
+  "name": "η",
+  "id": 458,
+  "no sheet": 0.521,
+  "3D, one written side": 0.521,
+  "ordinary reading": 0.626,
+  "read_sheet.py": 0.577,
+  "vesuvius_3d_ink": 0.513,
+  "argus_on_the_sheet": 0.59
+ },
+ {
+  "name": "π",
+  "id": 75,
+  "no sheet": 0.72,
+  "3D, one written side": 0.72,
+  "ordinary reading": 0.665,
+  "read_sheet.py": 0.698,
+  "vesuvius_3d_ink": 0.677,
+  "argus_on_the_sheet": 0.656
+ },
+ {
+  "name": "γ",
+  "id": 14,
+  "no sheet": 0.96,
+  "3D, one written side": 0.96,
+  "ordinary reading": 0.932,
+  "read_sheet.py": 0.958,
+  "vesuvius_3d_ink": 0.934,
+  "argus_on_the_sheet": 0.944
+ },
+ {
+  "name": "ν",
+  "id": 23,
+  "no sheet": 0.89,
+  "3D, one written side": 0.89,
+  "ordinary reading": 0.853,
+  "read_sheet.py": 0.897,
+  "vesuvius_3d_ink": 0.912,
+  "argus_on_the_sheet": 0.871
+ },
+ {
+  "name": "κ",
+  "id": 562,
+  "no sheet": 0.946,
+  "3D, one written side": 0.946,
+  "ordinary reading": 0.833,
+  "read_sheet.py": 0.917,
+  "vesuvius_3d_ink": 0.92,
+  "argus_on_the_sheet": 0.846
+ },
+ {
+  "name": "ω",
+  "id": 127,
+  "no sheet": 0.884,
+  "3D, one written side": 0.884,
+  "ordinary reading": 0.935,
+  "read_sheet.py": 0.927,
+  "vesuvius_3d_ink": 0.902,
+  "argus_on_the_sheet": 0.942
+ },
+ {
+  "name": "None",
+  "id": 551,
+  "no sheet": 0.931,
+  "3D, one written side": 0.931,
+  "ordinary reading": 0.925,
+  "read_sheet.py": 0.93,
+  "vesuvius_3d_ink": 0.883,
+  "argus_on_the_sheet": 0.926
+ },
+ {
+  "name": "δ",
+  "id": 523,
+  "no sheet": 0.869,
+  "3D, one written side": 0.869,
+  "ordinary reading": 0.943,
+  "read_sheet.py": 0.935,
+  "vesuvius_3d_ink": 0.893,
+  "argus_on_the_sheet": 0.96
+ },
+ {
+  "name": "τ",
+  "id": 11,
+  "no sheet": 0.933,
+  "3D, one written side": 0.933,
+  "ordinary reading": 0.97,
+  "read_sheet.py": 0.974,
+  "vesuvius_3d_ink": 0.955,
+  "argus_on_the_sheet": 0.975
+ },
+ {
+  "name": "υ",
+  "id": 505,
+  "no sheet": 0.931,
+  "3D, one written side": 0.931,
+  "ordinary reading": 0.91,
+  "read_sheet.py": 0.933,
+  "vesuvius_3d_ink": 0.94,
+  "argus_on_the_sheet": 0.923
+ },
+ {
+  "name": "α",
+  "id": 563,
+  "no sheet": 0.864,
+  "3D, one written side": 0.864,
+  "ordinary reading": 0.806,
+  "read_sheet.py": 0.848,
+  "vesuvius_3d_ink": 0.866,
+  "argus_on_the_sheet": 0.868
+ },
+ {
+  "name": "μ",
+  "id": 354,
+  "no sheet": 0.945,
+  "3D, one written side": 0.945,
+  "ordinary reading": 0.969,
+  "read_sheet.py": 0.974,
+  "vesuvius_3d_ink": 0.934,
+  "argus_on_the_sheet": 0.967
+ },
+ {
+  "name": "χ",
+  "id": 12,
+  "no sheet": 0.814,
+  "3D, one written side": 0.815,
+  "ordinary reading": 0.753,
+  "read_sheet.py": 0.827,
+  "vesuvius_3d_ink": 0.847,
+  "argus_on_the_sheet": 0.791
+ },
+ {
+  "name": "κ",
+  "id": 32,
+  "no sheet": 0.867,
+  "3D, one written side": 0.867,
+  "ordinary reading": 0.846,
+  "read_sheet.py": 0.88,
+  "vesuvius_3d_ink": 0.86,
+  "argus_on_the_sheet": 0.826
+ },
+ {
+  "name": "ν",
+  "id": 9,
+  "no sheet": 0.964,
+  "3D, one written side": 0.964,
+  "ordinary reading": 0.98,
+  "read_sheet.py": 0.978,
+  "vesuvius_3d_ink": 0.968,
+  "argus_on_the_sheet": 0.981
+ },
+ {
+  "name": "υ",
+  "id": 609,
+  "no sheet": 0.839,
+  "3D, one written side": 0.839,
+  "ordinary reading": 0.883,
+  "read_sheet.py": 0.87,
+  "vesuvius_3d_ink": 0.845,
+  "argus_on_the_sheet": 0.835
+ },
+ {
+  "name": "ν",
+  "id": 10,
+  "no sheet": 0.982,
+  "3D, one written side": 0.982,
+  "ordinary reading": 0.994,
+  "read_sheet.py": 0.994,
+  "vesuvius_3d_ink": 0.984,
+  "argus_on_the_sheet": 0.995
+ },
+ {
+  "name": "ρ",
+  "id": 152,
+  "no sheet": 0.88,
+  "3D, one written side": 0.88,
+  "ordinary reading": 0.806,
+  "read_sheet.py": 0.917,
+  "vesuvius_3d_ink": 0.769,
+  "argus_on_the_sheet": 0.817
+ },
+ {
+  "name": "η",
+  "id": 985,
+  "no sheet": 0.784,
+  "3D, one written side": 0.784,
+  "ordinary reading": 0.883,
+  "read_sheet.py": 0.848,
+  "vesuvius_3d_ink": 0.742,
+  "argus_on_the_sheet": 0.875
+ },
+ {
+  "name": "π",
+  "id": 26,
+  "no sheet": 0.737,
+  "3D, one written side": 0.737,
+  "ordinary reading": 0.721,
+  "read_sheet.py": 0.749,
+  "vesuvius_3d_ink": 0.77,
+  "argus_on_the_sheet": 0.76
+ },
+ {
+  "name": "κ",
+  "id": 22,
+  "no sheet": 0.878,
+  "3D, one written side": 0.878,
+  "ordinary reading": 0.898,
+  "read_sheet.py": 0.924,
+  "vesuvius_3d_ink": 0.869,
+  "argus_on_the_sheet": 0.908
+ },
+ {
+  "name": "None",
+  "id": 324,
+  "no sheet": 0.956,
+  "3D, one written side": 0.956,
+  "ordinary reading": 0.981,
+  "read_sheet.py": 0.984,
+  "vesuvius_3d_ink": 0.98,
+  "argus_on_the_sheet": 0.968
+ },
+ {
+  "name": "η",
+  "id": 920,
+  "no sheet": 0.849,
+  "3D, one written side": 0.849,
+  "ordinary reading": 0.891,
+  "read_sheet.py": 0.901,
+  "vesuvius_3d_ink": 0.882,
+  "argus_on_the_sheet": 0.885
+ },
+ {
+  "name": "η",
+  "id": 542,
+  "no sheet": 0.926,
+  "3D, one written side": 0.926,
+  "ordinary reading": 0.844,
+  "read_sheet.py": 0.902,
+  "vesuvius_3d_ink": 0.92,
+  "argus_on_the_sheet": 0.843
+ },
+ {
+  "name": "τ",
+  "id": 235,
+  "no sheet": 0.989,
+  "3D, one written side": 0.989,
+  "ordinary reading": 0.988,
+  "read_sheet.py": 0.992,
+  "vesuvius_3d_ink": 0.981,
+  "argus_on_the_sheet": 0.991
+ },
+ {
+  "name": "τ",
+  "id": 536,
+  "no sheet": 0.933,
+  "3D, one written side": 0.933,
+  "ordinary reading": 0.981,
+  "read_sheet.py": 0.979,
+  "vesuvius_3d_ink": 0.989,
+  "argus_on_the_sheet": 0.985
+ },
+ {
+  "name": "α",
+  "id": 194,
+  "no sheet": 0.679,
+  "3D, one written side": 0.682,
+  "ordinary reading": 0.933,
+  "read_sheet.py": 0.897,
+  "vesuvius_3d_ink": 0.74,
+  "argus_on_the_sheet": 0.893
+ },
+ {
+  "name": "ι",
+  "id": 5,
+  "no sheet": 0.93,
+  "3D, one written side": 0.93,
+  "ordinary reading": 0.994,
+  "read_sheet.py": 0.994,
+  "vesuvius_3d_ink": 0.977,
+  "argus_on_the_sheet": 0.995
+ },
+ {
+  "name": "None",
+  "id": 42,
+  "no sheet": 0.905,
+  "3D, one written side": 0.905,
+  "ordinary reading": 0.941,
+  "read_sheet.py": 0.94,
+  "vesuvius_3d_ink": 0.892,
+  "argus_on_the_sheet": 0.943
+ },
+ {
+  "name": "None",
+  "id": 531,
+  "no sheet": 0.614,
+  "3D, one written side": 0.614,
+  "ordinary reading": 0.696,
+  "read_sheet.py": 0.643,
+  "vesuvius_3d_ink": 0.601,
+  "argus_on_the_sheet": 0.693
+ },
+ {
+  "name": "κ",
+  "id": 159,
+  "no sheet": 0.809,
+  "3D, one written side": 0.809,
+  "ordinary reading": 0.839,
+  "read_sheet.py": 0.84,
+  "vesuvius_3d_ink": 0.771,
+  "argus_on_the_sheet": 0.79
+ },
+ {
+  "name": "None",
+  "id": 181,
+  "no sheet": 0.86,
+  "3D, one written side": 0.86,
+  "ordinary reading": 0.86,
+  "read_sheet.py": 0.935,
+  "vesuvius_3d_ink": 0.879,
+  "argus_on_the_sheet": 0.885
+ },
+ {
+  "name": "π",
+  "id": 341,
+  "no sheet": 0.892,
+  "3D, one written side": 0.892,
+  "ordinary reading": 0.952,
+  "read_sheet.py": 0.958,
+  "vesuvius_3d_ink": 0.922,
+  "argus_on_the_sheet": 0.933
+ },
+ {
+  "name": "η",
+  "id": 549,
+  "no sheet": 0.82,
+  "3D, one written side": 0.82,
+  "ordinary reading": 0.839,
+  "read_sheet.py": 0.859,
+  "vesuvius_3d_ink": 0.789,
+  "argus_on_the_sheet": 0.857
+ },
+ {
+  "name": "τ",
+  "id": 262,
+  "no sheet": 0.953,
+  "3D, one written side": 0.953,
+  "ordinary reading": 0.973,
+  "read_sheet.py": 0.976,
+  "vesuvius_3d_ink": 0.975,
+  "argus_on_the_sheet": 0.974
+ },
+ {
+  "name": "None",
+  "id": 342,
+  "no sheet": 0.935,
+  "3D, one written side": 0.935,
+  "ordinary reading": 0.97,
+  "read_sheet.py": 0.967,
+  "vesuvius_3d_ink": 0.925,
+  "argus_on_the_sheet": 0.922
+ },
+ {
+  "name": "κ",
+  "id": 444,
+  "no sheet": 0.678,
+  "3D, one written side": 0.678,
+  "ordinary reading": 0.804,
+  "read_sheet.py": 0.717,
+  "vesuvius_3d_ink": 0.726,
+  "argus_on_the_sheet": 0.822
+ },
+ {
+  "name": "None",
+  "id": 16,
+  "no sheet": 0.837,
+  "3D, one written side": 0.837,
+  "ordinary reading": 0.877,
+  "read_sheet.py": 0.848,
+  "vesuvius_3d_ink": 0.826,
+  "argus_on_the_sheet": 0.892
+ },
+ {
+  "name": "None",
+  "id": 87,
+  "no sheet": 0.964,
+  "3D, one written side": 0.964,
+  "ordinary reading": 0.962,
+  "read_sheet.py": 0.964,
+  "vesuvius_3d_ink": 0.962,
+  "argus_on_the_sheet": 0.958
+ },
+ {
+  "name": "ι",
+  "id": 3,
+  "no sheet": 0.819,
+  "3D, one written side": 0.819,
+  "ordinary reading": 0.804,
+  "read_sheet.py": 0.818,
+  "vesuvius_3d_ink": 0.786,
+  "argus_on_the_sheet": 0.808
+ },
+ {
+  "name": "None",
+  "id": 135,
+  "no sheet": 0.877,
+  "3D, one written side": 0.877,
+  "ordinary reading": 0.869,
+  "read_sheet.py": 0.92,
+  "vesuvius_3d_ink": 0.833,
+  "argus_on_the_sheet": 0.833
+ },
+ {
+  "name": "ο",
+  "id": 227,
+  "no sheet": 0.84,
+  "3D, one written side": 0.84,
+  "ordinary reading": 0.876,
+  "read_sheet.py": 0.87,
+  "vesuvius_3d_ink": 0.885,
+  "argus_on_the_sheet": 0.888
+ },
+ {
+  "name": "ν",
+  "id": 412,
+  "no sheet": 0.869,
+  "3D, one written side": 0.869,
+  "ordinary reading": 0.846,
+  "read_sheet.py": 0.877,
+  "vesuvius_3d_ink": 0.822,
+  "argus_on_the_sheet": 0.833
+ },
+ {
+  "name": "η",
+  "id": 192,
+  "no sheet": 0.94,
+  "3D, one written side": 0.94,
+  "ordinary reading": 0.966,
+  "read_sheet.py": 0.967,
+  "vesuvius_3d_ink": 0.936,
+  "argus_on_the_sheet": 0.959
+ },
+ {
+  "name": "None",
+  "id": 19,
+  "no sheet": 0.937,
+  "3D, one written side": 0.937,
+  "ordinary reading": 0.949,
+  "read_sheet.py": 0.95,
+  "vesuvius_3d_ink": 0.938,
+  "argus_on_the_sheet": 0.95
+ },
+ {
+  "name": "η",
+  "id": 510,
+  "no sheet": 0.874,
+  "3D, one written side": 0.874,
+  "ordinary reading": 0.917,
+  "read_sheet.py": 0.917,
+  "vesuvius_3d_ink": 0.905,
+  "argus_on_the_sheet": 0.912
+ },
+ {
+  "name": "ν",
+  "id": 79,
+  "no sheet": 0.939,
+  "3D, one written side": 0.939,
+  "ordinary reading": 0.953,
+  "read_sheet.py": 0.955,
+  "vesuvius_3d_ink": 0.947,
+  "argus_on_the_sheet": 0.937
+ },
+ {
+  "name": "None",
+  "id": 325,
+  "no sheet": 0.917,
+  "3D, one written side": 0.917,
+  "ordinary reading": 0.96,
+  "read_sheet.py": 0.962,
+  "vesuvius_3d_ink": 0.939,
+  "argus_on_the_sheet": 0.934
+ },
+ {
+  "name": "None",
+  "id": 21,
+  "no sheet": 0.94,
+  "3D, one written side": 0.94,
+  "ordinary reading": 0.924,
+  "read_sheet.py": 0.942,
+  "vesuvius_3d_ink": 0.911,
+  "argus_on_the_sheet": 0.935
+ },
+ {
+  "name": "μ",
+  "id": 7,
+  "no sheet": 0.918,
+  "3D, one written side": 0.918,
+  "ordinary reading": 0.965,
+  "read_sheet.py": 0.949,
+  "vesuvius_3d_ink": 0.929,
+  "argus_on_the_sheet": 0.948
+ },
+ {
+  "name": "α",
+  "id": 4,
+  "no sheet": 0.914,
+  "3D, one written side": 0.914,
+  "ordinary reading": 0.933,
+  "read_sheet.py": 0.942,
+  "vesuvius_3d_ink": 0.911,
+  "argus_on_the_sheet": 0.894
+ },
+ {
+  "name": "γ",
+  "id": 2,
+  "no sheet": 0.973,
+  "3D, one written side": 0.973,
+  "ordinary reading": 0.969,
+  "read_sheet.py": 0.971,
+  "vesuvius_3d_ink": 0.973,
+  "argus_on_the_sheet": 0.961
+ },
+ {
+  "name": "None",
+  "id": 507,
+  "no sheet": 0.929,
+  "3D, one written side": 0.929,
+  "ordinary reading": 0.97,
+  "read_sheet.py": 0.963,
+  "vesuvius_3d_ink": 0.935,
+  "argus_on_the_sheet": 0.979
+ },
+ {
+  "name": "τ",
+  "id": 236,
+  "no sheet": 0.946,
+  "3D, one written side": 0.946,
+  "ordinary reading": 0.913,
+  "read_sheet.py": 0.944,
+  "vesuvius_3d_ink": 0.922,
+  "argus_on_the_sheet": 0.933
+ },
+ {
+  "name": "ι",
+  "id": 33,
+  "no sheet": 0.72,
+  "3D, one written side": 0.72,
+  "ordinary reading": 0.718,
+  "read_sheet.py": 0.761,
+  "vesuvius_3d_ink": 0.78,
+  "argus_on_the_sheet": 0.74
+ },
+ {
+  "name": "ν",
+  "id": 628,
+  "no sheet": 0.817,
+  "3D, one written side": 0.817,
+  "ordinary reading": 0.766,
+  "read_sheet.py": 0.868,
+  "vesuvius_3d_ink": 0.84,
+  "argus_on_the_sheet": 0.803
+ },
+ {
+  "name": "ν",
+  "id": 873,
+  "no sheet": 0.879,
+  "3D, one written side": 0.879,
+  "ordinary reading": 0.874,
+  "read_sheet.py": 0.895,
+  "vesuvius_3d_ink": 0.906,
+  "argus_on_the_sheet": 0.886
+ },
+ {
+  "name": "η",
+  "id": 275,
+  "no sheet": 0.861,
+  "3D, one written side": 0.861,
+  "ordinary reading": 0.852,
+  "read_sheet.py": 0.878,
+  "vesuvius_3d_ink": 0.842,
+  "argus_on_the_sheet": 0.85
+ },
+ {
+  "name": "ν",
+  "id": 24,
+  "no sheet": 0.825,
+  "3D, one written side": 0.825,
+  "ordinary reading": 0.84,
+  "read_sheet.py": 0.878,
+  "vesuvius_3d_ink": 0.901,
+  "argus_on_the_sheet": 0.893
+ },
+ {
+  "name": "None",
+  "id": 379,
+  "no sheet": 0.924,
+  "3D, one written side": 0.924,
+  "ordinary reading": 0.968,
+  "read_sheet.py": 0.953,
+  "vesuvius_3d_ink": 0.955,
+  "argus_on_the_sheet": 0.976
+ },
+ {
+  "name": "υ",
+  "id": 784,
+  "no sheet": 0.892,
+  "3D, one written side": 0.892,
+  "ordinary reading": 0.905,
+  "read_sheet.py": 0.902,
+  "vesuvius_3d_ink": 0.893,
+  "argus_on_the_sheet": 0.907
+ },
+ {
+  "name": "η",
+  "id": 826,
+  "no sheet": 0.745,
+  "3D, one written side": 0.745,
+  "ordinary reading": 0.762,
+  "read_sheet.py": 0.765,
+  "vesuvius_3d_ink": 0.754,
+  "argus_on_the_sheet": 0.79
+ },
+ {
+  "name": "None",
+  "id": 206,
+  "no sheet": 0.876,
+  "3D, one written side": 0.876,
+  "ordinary reading": 0.799,
+  "read_sheet.py": 0.885,
+  "vesuvius_3d_ink": 0.869,
+  "argus_on_the_sheet": 0.814
+ },
+ {
+  "name": "μ",
+  "id": 1,
+  "no sheet": 0.942,
+  "3D, one written side": 0.942,
+  "ordinary reading": 0.929,
+  "read_sheet.py": 0.939,
+  "vesuvius_3d_ink": 0.93,
+  "argus_on_the_sheet": 0.938
+ },
+ {
+  "name": "α",
+  "id": 286,
+  "no sheet": 0.727,
+  "3D, one written side": 0.727,
+  "ordinary reading": 0.723,
+  "read_sheet.py": 0.738,
+  "vesuvius_3d_ink": 0.698,
+  "argus_on_the_sheet": 0.78
+ },
+ {
+  "name": "ο",
+  "id": 360,
+  "no sheet": 0.692,
+  "3D, one written side": 0.692,
+  "ordinary reading": 0.792,
+  "read_sheet.py": 0.757,
+  "vesuvius_3d_ink": 0.752,
+  "argus_on_the_sheet": 0.795
+ },
+ {
+  "name": "μ",
+  "id": 306,
+  "no sheet": 0.772,
+  "3D, one written side": 0.772,
+  "ordinary reading": 0.737,
+  "read_sheet.py": 0.761,
+  "vesuvius_3d_ink": 0.733,
+  "argus_on_the_sheet": 0.734
+ },
+ {
+  "name": "τ",
+  "id": 202,
+  "no sheet": 0.966,
+  "3D, one written side": 0.966,
+  "ordinary reading": 0.974,
+  "read_sheet.py": 0.978,
+  "vesuvius_3d_ink": 0.973,
+  "argus_on_the_sheet": 0.972
+ },
+ {
+  "name": "ι",
+  "id": 564,
+  "no sheet": 0.8,
+  "3D, one written side": 0.8,
+  "ordinary reading": 0.817,
+  "read_sheet.py": 0.818,
+  "vesuvius_3d_ink": 0.815,
+  "argus_on_the_sheet": 0.783
+ },
+ {
+  "name": "None",
+  "id": 46,
+  "no sheet": 0.823,
+  "3D, one written side": 0.823,
+  "ordinary reading": 0.847,
+  "read_sheet.py": 0.861,
+  "vesuvius_3d_ink": 0.783,
+  "argus_on_the_sheet": 0.891
+ },
+ {
+  "name": "ν",
+  "id": 232,
+  "no sheet": 0.906,
+  "3D, one written side": 0.906,
+  "ordinary reading": 0.901,
+  "read_sheet.py": 0.922,
+  "vesuvius_3d_ink": 0.941,
+  "argus_on_the_sheet": 0.924
+ },
+ {
+  "name": "ν",
+  "id": 209,
+  "no sheet": 0.822,
+  "3D, one written side": 0.813,
+  "ordinary reading": 0.751,
+  "read_sheet.py": 0.772,
+  "vesuvius_3d_ink": 0.841,
+  "argus_on_the_sheet": 0.71
+ },
+ {
+  "name": "χ",
+  "id": 541,
+  "no sheet": 0.896,
+  "3D, one written side": 0.896,
+  "ordinary reading": 0.812,
+  "read_sheet.py": 0.906,
+  "vesuvius_3d_ink": 0.89,
+  "argus_on_the_sheet": 0.869
+ },
+ {
+  "name": "None",
+  "id": 897,
+  "no sheet": 0.767,
+  "3D, one written side": 0.767,
+  "ordinary reading": 0.849,
+  "read_sheet.py": 0.847,
+  "vesuvius_3d_ink": 0.788,
+  "argus_on_the_sheet": 0.9
+ },
+ {
+  "name": "η",
+  "id": 943,
+  "no sheet": 0.911,
+  "3D, one written side": 0.912,
+  "ordinary reading": 0.84,
+  "read_sheet.py": 0.894,
+  "vesuvius_3d_ink": 0.884,
+  "argus_on_the_sheet": 0.838
+ },
+ {
+  "name": "ν",
+  "id": 179,
+  "no sheet": 0.922,
+  "3D, one written side": 0.922,
+  "ordinary reading": 0.884,
+  "read_sheet.py": 0.925,
+  "vesuvius_3d_ink": 0.869,
+  "argus_on_the_sheet": 0.928
+ },
+ {
+  "name": "η",
+  "id": 296,
+  "no sheet": 0.879,
+  "3D, one written side": 0.879,
+  "ordinary reading": 0.893,
+  "read_sheet.py": 0.919,
+  "vesuvius_3d_ink": 0.88,
+  "argus_on_the_sheet": 0.949
+ },
+ {
+  "name": "χ",
+  "id": 13,
+  "no sheet": 0.799,
+  "3D, one written side": 0.799,
+  "ordinary reading": 0.879,
+  "read_sheet.py": 0.84,
+  "vesuvius_3d_ink": 0.906,
+  "argus_on_the_sheet": 0.86
+ },
+ {
+  "name": "η",
+  "id": 1020,
+  "no sheet": 0.842,
+  "3D, one written side": 0.842,
+  "ordinary reading": 0.862,
+  "read_sheet.py": 0.858,
+  "vesuvius_3d_ink": 0.786,
+  "argus_on_the_sheet": 0.849
+ },
+ {
+  "name": "None",
+  "id": 102,
+  "no sheet": 0.903,
+  "3D, one written side": 0.904,
+  "ordinary reading": 0.932,
+  "read_sheet.py": 0.946,
+  "vesuvius_3d_ink": 0.904,
+  "argus_on_the_sheet": 0.911
+ },
+ {
+  "name": "None",
+  "id": 955,
+  "no sheet": 0.694,
+  "3D, one written side": 0.694,
+  "ordinary reading": 0.703,
+  "read_sheet.py": 0.697,
+  "vesuvius_3d_ink": 0.655,
+  "argus_on_the_sheet": 0.701
+ },
+ {
+  "name": "None",
+  "id": 204,
+  "no sheet": 0.923,
+  "3D, one written side": 0.923,
+  "ordinary reading": 0.961,
+  "read_sheet.py": 0.954,
+  "vesuvius_3d_ink": 0.963,
+  "argus_on_the_sheet": 0.941
+ },
+ {
+  "name": "None",
+  "id": 282,
+  "no sheet": 0.955,
+  "3D, one written side": 0.955,
+  "ordinary reading": 0.924,
+  "read_sheet.py": 0.936,
+  "vesuvius_3d_ink": 0.957,
+  "argus_on_the_sheet": 0.921
+ },
+ {
+  "name": "γ",
+  "id": 15,
+  "no sheet": 0.949,
+  "3D, one written side": 0.949,
+  "ordinary reading": 0.976,
+  "read_sheet.py": 0.983,
+  "vesuvius_3d_ink": 0.948,
+  "argus_on_the_sheet": 0.978
+ },
+ {
+  "name": "ν",
+  "id": 437,
+  "no sheet": 0.883,
+  "3D, one written side": 0.883,
+  "ordinary reading": 0.944,
+  "read_sheet.py": 0.938,
+  "vesuvius_3d_ink": 0.904,
+  "argus_on_the_sheet": 0.952
+ },
+ {
+  "name": "None",
+  "id": 160,
+  "no sheet": 0.811,
+  "3D, one written side": 0.811,
+  "ordinary reading": 0.814,
+  "read_sheet.py": 0.848,
+  "vesuvius_3d_ink": 0.873,
+  "argus_on_the_sheet": 0.806
+ },
+ {
+  "name": "ν",
+  "id": 745,
+  "no sheet": 0.943,
+  "3D, one written side": 0.943,
+  "ordinary reading": 0.986,
+  "read_sheet.py": 0.983,
+  "vesuvius_3d_ink": 0.943,
+  "argus_on_the_sheet": 0.989
+ },
+ {
+  "name": "ο",
+  "id": 96,
+  "no sheet": 0.601,
+  "3D, one written side": 0.601,
+  "ordinary reading": 0.675,
+  "read_sheet.py": 0.651,
+  "vesuvius_3d_ink": 0.595,
+  "argus_on_the_sheet": 0.684
+ },
+ {
+  "name": "κ",
+  "id": 753,
+  "no sheet": 0.921,
+  "3D, one written side": 0.922,
+  "ordinary reading": 0.875,
+  "read_sheet.py": 0.905,
+  "vesuvius_3d_ink": 0.926,
+  "argus_on_the_sheet": 0.886
+ },
+ {
+  "name": "None",
+  "id": 208,
+  "no sheet": 0.832,
+  "3D, one written side": 0.828,
+  "ordinary reading": 0.851,
+  "read_sheet.py": 0.847,
+  "vesuvius_3d_ink": 0.81,
+  "argus_on_the_sheet": 0.847
+ },
+ {
+  "name": "η",
+  "id": 473,
+  "no sheet": 0.854,
+  "3D, one written side": 0.861,
+  "ordinary reading": 0.76,
+  "read_sheet.py": 0.852,
+  "vesuvius_3d_ink": 0.836,
+  "argus_on_the_sheet": 0.769
+ }
+]
