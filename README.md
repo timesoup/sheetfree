@@ -25,6 +25,12 @@ Ink sits on one face of the papyrus. So we read the same papyrus again from its 
 | Mean AUC against the label (0.5 is chance, 1 is perfect) | **0.869** | 0.495 |
 | Letters above 0.8 | **80** | 0 |
 
+## The same lines on other scrolls
+
+![PHerc0306B and PHerc0343: the published ink map, SheetFree with no sheet, and the control](published-text.png)
+
+Left, the published ink map, made on a traced sheet. Middle, SheetFree, which was given no sheet. Right, the same papyrus from the wrong side. Against the published maps SheetFree scores 0.983 and 0.961, and the wrong side 0.470 and 0.677. Those maps come from Reader V3, one of our two networks, so this shows that the traced sheet isn't needed; it is not separate proof of ink.
+
 ## Six metres of papyrus in one run
 
 We gave SheetFree one slab of PHerc0814, the scroll's centre line and no traced sheet: 45 mm of the scroll's height, 29,533 cubes. It took 1 hour 52 minutes on two machines working in parallel, one of them with an RTX 3080. At its measured speed, that card alone would need a little over five hours.
@@ -76,7 +82,7 @@ On 28 December the organisers [announced](https://scrollprize.substack.com/p/san
 
 Here the winning map is taken as the answer. It marks more than the accepted letters, so not all of it is certain ink. Credit for the winning text: Priyank Aranke (PHerc0257, PHerc1218) and The Garden Variety (PHerc1545), surfaces and ink maps CC BY-NC 4.0.
 
-More published text, on PHerc0358, PHerc0306B, PHerc0343 and PHerc0211, is in [the full results](RESULTS.md#more-published-text-read-without-a-sheet).
+More published text, on PHerc0358 and PHerc0211, is in [the full results](RESULTS.md#more-published-text-read-without-a-sheet).
 
 ## Use it
 
