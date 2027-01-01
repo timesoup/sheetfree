@@ -16,14 +16,19 @@ The same sheet twice: the raw CT scan, where you see only fibres, then SheetFree
 
 Ink sits on one face of the papyrus. So we read the same papyrus again from its back, with everything else unchanged. Real letters should disappear, and they do.
 
+![One passage of PHerc0139 read by SheetFree from the written side and from the wrong side](both-sides.png)
+
+*The passage from the top of this page, read from both sides. One fixed grey range for both.*
+
 ![Ten letters of PHerc0814: the label, the usual way, SheetFree, and SheetFree from the wrong side](letters.png)
 
 *The ten letters of PHerc0814 that SheetFree reads best, out of 97. The label shapes were mostly cut from a published prediction made the usual way, so the first two rows match by design. The third row was made without a sheet.*
 
-| All 97 complete letters in this part of PHerc0814 | SheetFree | Wrong side |
+| All complete letters in the 18 mm we read from both sides | SheetFree | Wrong side |
 |---|---|---|
-| Mean AUC against the label (0.5 is chance, 1 is perfect) | **0.869** | 0.495 |
-| Letters above 0.8 | **80** | 0 |
+| PHerc0814, 97 letters: mean AUC (0.5 is chance, 1 is perfect) | **0.869** | 0.495 |
+| PHerc0139, 86 letters: mean AUC | **0.849** | 0.528 |
+| Letters above 0.8, both scrolls | **140** of 183 | 0 of 183 |
 
 ## The same lines on other scrolls
 
@@ -41,14 +46,16 @@ We gave SheetFree one slab of PHerc0814, the scroll's centre line and no traced 
 
 **Then it says where to trace first.** `where_to_trace.py` ranks 1.2 mm blocks by how much strong ink they hold. It needs no labels and no sheet, and we fixed the rule before scoring any letter:
 
-| The best 10% of blocks hold | Labelled letters | Traced papyrus | Better than chance |
+| The best 10% of blocks hold | Labelled letters | Traced papyrus | Against chance |
 |---|---|---|---|
 | **PHerc0814, whole slab** | **51%** of 501 | 18% | **2.9 times** |
-| PHerc0139, 18 mm | 30% of 93 | 16% | 1.9 times |
 | PHerc0814 from the wrong side, middle 18 mm | 24% of 469 | 15% | 1.6 times |
 | PHerc0814 by scan brightness alone, middle 18 mm | 8% of 469 | 14% | 0.6 times |
+| **PHerc0139, 18 mm** | **30%** of 93 | 16% | **1.9 times** |
+| PHerc0139 from the wrong side | 12% of 93 | 15% | 0.8 times |
+| PHerc0139 by scan brightness alone | 12% of 93 | 11% | 1.0 times |
 
-The wrong side still does a little better than chance, because people could only label letters on well-kept papyrus. Most of PHerc0814's lead comes from the written side. We did not run that control on PHerc0139.
+From the wrong side the lead disappears on PHerc0139 and shrinks on PHerc0814. What is left there comes from well-kept papyrus: people could only label letters where the papyrus is in good shape.
 
 **[Download the finished slab](../../releases/tag/pherc0814)**: the scores at half size (3 GB), the full-size reading along the strip, and the ranked places, so you can use the result without running anything.
 
